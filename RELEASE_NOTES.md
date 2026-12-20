@@ -1,6 +1,6 @@
 ## Auto Torch v1.12.0
 
-适用于 **Minecraft 1.7.10~26.4 / NeoForge、Forge、Fabric**。
+适用于 **Minecraft 1.7.10~26.4.1 / NeoForge、Forge、Fabric**。
 
 本次更新让区间照明任务支持水下补光功能。
 
@@ -12,6 +12,10 @@
 
 - 优化: 给分段开关的未选中的部分新增阴影
 - 优化: 更新所有依赖到最新版本
+
+### 适配
+
+- 适配: 支持 Minecraft 26.4.1
 
 ### 修复
 
